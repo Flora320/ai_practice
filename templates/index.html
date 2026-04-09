@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线练习平台</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>在线练习平台</h1>
+      <p>题库来源：PDF 自动解析，支持单选与填空，提交后自动判分、统计与错题追踪。</p>
+    </header>
+
+    <section class="toolbar">
+      <button id="refreshBtn">刷新题库</button>
+      <button id="submitBtn" class="primary">提交判分</button>
+      <button id="redoBtn">重做</button>
+      <button id="answerBtn">查看全部答案</button>
+      <button id="wrongBtn">错题本</button>
+      <button id="exportBtn">导出成绩</button>
+    </section>
+
+    <section id="summary" class="summary"></section>
+    <section id="stats" class="stats"></section>
+
+    <section id="questionsRoot" class="questions-root"></section>
+
+    <section id="wrongPanel" class="wrong-panel hidden">
+      <div class="panel-header">
+        <h2>错题本</h2>
+        <div class="panel-actions">
+          <button id="clearWrongBtn">清空错题本</button>
+          <button id="closeWrongBtn">关闭</button>
+        </div>
+      </div>
+      <div id="wrongList"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

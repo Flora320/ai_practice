@@ -1,0 +1,13 @@
+构建完成
+{
+  "pdf_count": 1,
+  "single_count": 209,
+  "fill_count": 209,
+  "question_count": 418,
+  "markdown_out": "data\\question_bank.md",
+  "json_out": "data\\questions.json",
+  "db_out": "data\\quiz_store.db"
+}
+[INFO] Open in browser: http://127.0.0.1:8000
+ * Serving Flask app 'app'
+ * Debug mode: off
